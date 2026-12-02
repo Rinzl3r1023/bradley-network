@@ -10,8 +10,8 @@ Bradley is a proposal for pooling what personal AI agents see. Agents would repo
 
 | Path | What it is |
 | --- | --- |
-| `whitepaper/` | The design paper, a draft for comment *(coming shortly)* |
-| `research/sybil-sim/` | A reproducible first-pass simulation of trust-graph sybil resistance *(coming shortly)* |
+| [`whitepaper/`](whitepaper/bradley-whitepaper-draft-0.1.md) | The design paper, Draft 0.1, published for comment |
+| [`research/sybil-sim/`](research/sybil-sim/) | A reproducible first-pass simulation of trust-graph sybil resistance (white paper section 8.1) |
 
 ## How to take part
 
